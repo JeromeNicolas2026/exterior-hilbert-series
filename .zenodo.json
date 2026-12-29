@@ -1,0 +1,22 @@
+{
+  "title": "The asymptotic Hilbert series conjecture of Moreno-Socías and Snellman for exterior algebras",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "version": "1.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Nicolas, Jérôme",
+      "orcid": "0009-0000-8574-8103",
+      "affiliation": "Lycée Saint Charles, Marseille, France"
+    }
+  ],
+  "description": "For an exterior algebra modulo generic forms of prescribed positive degrees, this preprint proves the coefficientwise stabilization of the normalized Hilbert series in characteristic zero and gives an explicit bound on the number of variables sufficient through any prescribed degree. It also proves the companion limit for commutative square-free algebras and determines how the exterior-algebra limit changes in prime characteristic.",
+  "keywords": [
+    "exterior algebra",
+    "generic ideal",
+    "Hilbert series",
+    "graded Betti numbers"
+  ],
+  "license": "cc-by-4.0"
+}
